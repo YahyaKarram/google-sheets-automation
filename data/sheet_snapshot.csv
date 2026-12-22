@@ -1,0 +1,5 @@
+company,domain,country,contact_email,status,owner,last_touch
+Muller Maschinenbau,mueller-maschinenbau.de,DE,anna.mueller@example.de,contacted,Yahya,2026-12-10
+Nordwind Logistik,nordwind-logistik.de,DE,sales@example.de,new,Yahya,
+Kern Precision,kern-precision.de,DE,k.kern@example.de,replied,Yahya,2026-12-14
+Rinaldi Impianti,rinaldi-impianti.it,IT,info@example.it,new,Yahya,
